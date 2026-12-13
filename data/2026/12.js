@@ -2542,7 +2542,7 @@ Object.assign(DATA, {
       },
       {
         "code": "281A",
-        "name": "インフォメテ",
+        "name": "インフォメティス",
         "market": "東証グロース",
         "site": "https://informetis.com/",
         "tv": "TSE-281A",

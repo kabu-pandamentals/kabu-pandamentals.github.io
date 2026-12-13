@@ -142,6 +142,7 @@
   .nikkei .delta.up{color:var(--up);}
   .nikkei .delta.down{color:var(--down);}
   .nikkei .note{font-size:12.5px;color:var(--muted);flex:1;min-width:280px;}
+  .nikkei .nikkei-tv{display:inline-flex;margin-top:8px;}
 
   /* ---------- Scoreboard (signature element) ---------- */
   .scoreboard{
@@ -548,6 +549,16 @@
     <div>
       <div class="label">日経平均株価</div>
       <div class="value" id="nikkeiValue">64,611.15</div>
+      <a class="tv-link nikkei-tv" href="https://jp.tradingview.com/symbols/TVC-NI225/" target="_blank" rel="noopener">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+          <path d="M2 12L6 7L9 10L14 3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="14" cy="3" r="1.4" fill="currentColor"/>
+        </svg>
+        <span class="tv-text">
+          <span class="tv-main">TradingView</span>
+          <span class="tv-sub">チャートを見る ↗</span>
+        </span>
+      </a>
     </div>
     <div>
       <div class="label">前日比</div>
@@ -917,15 +928,15 @@ function renderKessan(earnings, dateKey){
 // ==================================================================
 var DATA = {};
 </script>
-<script src="data/2026/07.js?v=20261211"></script>
-<script src="data/2026/08.js?v=20261211"></script>
-<script src="data/2026/09.js?v=20261211"></script>
-<script src="data/2026/10.js?v=20261211"></script>
-<script src="data/2026/11.js?v=20261211"></script>
-<script src="data/2026/12.js?v=20261211"></script>
+<script src="data/2026/07.js?v=20261213"></script>
+<script src="data/2026/08.js?v=20261213"></script>
+<script src="data/2026/09.js?v=20261213"></script>
+<script src="data/2026/10.js?v=20261213"></script>
+<script src="data/2026/11.js?v=20261213"></script>
+<script src="data/2026/12.js?v=20261213"></script>
 <!-- 新しい月のデータを追加する場合は、ここに <script src="data/YYYY/MM.js?v=YYYYMMDD"></script> を追記する -->
 <!-- データファイルを更新するたびに、全ての ?v= の値を更新日(YYYYMMDD)に合わせて書き換えること（ブラウザキャッシュ対策） -->
-<script src="data/upcoming-ipo.js?v=20261211"></script>
+<script src="data/upcoming-ipo.js?v=20261213"></script>
 <script>
 
 // ==================================================================
