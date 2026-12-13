@@ -2555,7 +2555,7 @@ Object.assign(DATA, {
       },
       {
         "code": "5032",
-        "name": "エニーカラー",
+        "name": "ＡＮＹＣＯＬＯＲ",
         "market": "東証プライム",
         "site": "https://www.anycolor.co.jp/",
         "tv": "TSE-5032",
