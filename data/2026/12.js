@@ -8033,7 +8033,7 @@ Object.assign(DATA, {
       },
       {
         "code": "4588",
-        "name": "オンコリス",
+        "name": "オンコリスバイオファーマ",
         "market": "東証グロース",
         "site": "https://www.oncolys.com/",
         "tv": "TSE-4588",
